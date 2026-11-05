@@ -4790,6 +4790,85 @@ input[type=radio]:checked + .try-btn {
   }
 }
 
+.user-list__status {
+  padding: 6.5px 16px;
+  font-size: 16px;
+  line-height: 1;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.user-list__status--active {
+  color: var(--color-green-status);
+  background-color: var(--color-green-status-background);
+}
+
+.user-list__status--pending {
+  color: var(--color-black);
+  background-color: var(--color-orange);
+}
+
+.user-list__status--expired {
+  color: var(--color-red-status);
+  background-color: var(--color-red-status-background);
+}
+
+.user-list__notice {
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.user-list__notice--warning {
+  color: var(--color-gold);
+  background-color: var(--color-orange-light);
+}
+
+.user-list__notice--danger {
+  color: var(--color-red-status);
+  background-color: var(--color-red-status-background);
+}
+
+.user-list__item:last-child {
+  border-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.user-modal .modal-content {
+  padding: 24px;
+  border-radius: 8px;
+  color: var(--color-nav-black);
+}
+
+.user-modal .modal-body {
+  padding: 0;
+}
+
+.user-modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 12px;
+}
+
+.user-modal__close:focus {
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+
+.user-modal__icon {
+  font-size: 64px;
+  line-height: 1;
+  color: var(--color-gold);
+}
+
 p {
   margin-bottom: 24px;
 }
