@@ -391,12 +391,12 @@
         </section>
 
         <nav class="bel-grid" aria-label="Сервисы индексов Беларуси">
-          <a class="bel-card" href="#basket">
+          <a class="bel-card" href="bel-cart.html">
             <img class="bel-icon" src="./img/bel-indexes/cart.png" alt="">
             <span class="bel-title">Моя корзина</span>
             Рассчитывайте стоимость своей корзины
           </a>
-          <a class="bel-card" href="#indexes">
+          <a class="bel-card" href="bel-indexes-all.html">
             <img class="bel-icon" src="./img/bel-indexes/chart.png" alt="">
             <span class="bel-title">Народные индексы</span>
             Сравнивайте стоимость продуктов, готовых наборов и необходимых товаров
@@ -406,7 +406,7 @@
             <span class="bel-title">Где базовая корзина дешевле?</span>
             Сравнивайте цены товаров базовой корзины по регионам
           </a>
-          <a class="bel-card" href="#prices">
+          <a class="bel-card" href="bel-price.html">
             <img class="bel-icon" src="./img/bel-indexes/scan-search.png" alt="">
             <span class="bel-title">Узнать цену</span>
             Сравнивайте цены на товары в разных регионах Беларуси
@@ -433,9 +433,9 @@
 </div>
 
             <div class="bel-box">
-              <div class="d-flex justify-content-between align-items-center">
-                <h3>Динамика стоимости</h3>
-                <div class="bel-actions d-flex gap-2">
+  <div class="d-flex justify-content-between align-items-center">
+    <h3>Динамика стоимости</h3>
+    <div class="bel-actions d-flex gap-2">
   <div class="dropdown">
     <button type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Скачать данные">
       <img src="./img/icons/download-file.svg" width="20" alt="">
@@ -451,27 +451,27 @@
   </button>
 </div>
 
-              </div>
-              <div class="bel-years d-flex gap-3 my-3" role="group" aria-label="Год">
-                <label><input type="radio" name="basket-year" value="2025">2025</label>
-                <label><input type="radio" name="basket-year" value="2026" checked>2026</label>
-              </div>
-              <div class="bel-chart">
-                <canvas aria-label="Динамика стоимости базовой корзины в белорусских рублях" role="img"></canvas>
-              </div>
-              <p class="fs-14 color-gray-dark mt-3">*Данные рассчитаны для трудоспособного населения</p>
-            </div>
+  </div>
+  <div class="bel-years d-flex gap-3 my-3" role="group" aria-label="Год">
+    <label><input type="radio" name="basket-year" value="2025">2025</label>
+    <label><input type="radio" name="basket-year" value="2026" checked>2026</label>
+  </div>
+  <div class="bel-chart">
+    <canvas aria-label="Динамика стоимости в белорусских рублях" role="img"></canvas>
+  </div>
+</div>
+
           </div>
         </section>
 
         <div class="bel-comparison">
           <section id="regions">
-            <h2>Где базовая корзина дешевле
-              <button type="button" class="bi bi-question-circle" aria-label="О карте" data-bs-toggle="tooltip"
-                title="Выберите область или Минск, чтобы увидеть стоимость базовой корзины и её изменение за период."></button>
-            </h2>
-            <div class="bel-panel border-20">
-              <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+  <h2><span data-map-heading>Где базовая корзина дешевле</span>
+    <button type="button" class="bi bi-question-circle" aria-label="О карте" data-bs-toggle="tooltip"
+      title="Выберите регион, чтобы увидеть стоимость и её изменение за период."></button>
+  </h2>
+  <div class="bel-panel border-20">
+    <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
   <div class="bel-period d-flex flex-wrap gap-2 gap-sm-3" role="group" aria-label="Период">
     <button type="button" data-period="week" aria-pressed="true">Неделя</button>
     <button type="button" data-period="month" aria-pressed="false">Месяц</button>
@@ -495,8 +495,8 @@
 
 </div>
 
-              <div class="bel-map">
-                <svg viewBox="12 14 1036 896" role="group" aria-label="Стоимость базовой корзины по регионам Беларуси">
+    <div class="bel-map">
+      <svg viewBox="12 14 1036 896" role="group" aria-label="Стоимость базовой корзины по регионам Беларуси">
   <path data-region="Витебская область" tabindex="0" role="button"
     d="M340 241 L350 225 Q346 207 369 215 L386 217 393 196 Q423 185 394 180 L369 179 386 125 386 108 410 108 426 83 444 81 458 90 466 83 492 90 498 65 529 29 549 20 568 42 596 30 608 37 614 59 625 62 646 44 690 62 681 92 695 111 720 93 730 95 742 78 764 84 774 76 817 103 814 112 834 127 849 125 850 166 836 182 861 235 849 234 849 247 834 273 879 308 864 337 861 346 849 343 845 350 821 346 814 362 802 367 791 358 778 365 784 354 766 358 763 352 752 369 736 364 733 358 709 366 690 372 683 359 696 313 676 318 664 306 644 310 626 310 628 320 608 315 601 302 588 305 581 322 565 306 526 310 522 303 508 307 497 283 484 281 474 262 461 261 457 239 437 241 435 248 410 245 399 250 391 243 371 246 361 242 352 252Z"/>
   <path data-region="Гродненская область" tabindex="0" role="button"
@@ -513,13 +513,14 @@
     d="M469 451 Q463 410 489 420 L505 425 518 420 515 441 520 455 498 457 487 462 482 456Z"/>
 </svg>
 
-                <div class="bel-tooltip" role="status" hidden></div>
-              </div>
-              <div class="bel-scale d-flex align-items-center justify-content-center gap-3 color-gray-dark fs-14">
-                Выше <span></span> Ниже
-              </div>
-            </div>
-          </section>
+      <div class="bel-tooltip" role="status" hidden></div>
+    </div>
+    <div class="bel-scale d-flex align-items-center justify-content-center gap-3 color-gray-dark fs-14">
+      Выше <span></span> Ниже
+    </div>
+  </div>
+</section>
+
           <section id="prices">
             <h2>Изменение цен в базовой корзине
               <button type="button" class="bi bi-question-circle" aria-label="Об изменении цен в базовой корзине" data-bs-toggle="tooltip"
@@ -585,93 +586,47 @@
               <button type="button" class="bi bi-question-circle" aria-label="О народных индексах"
                 data-bs-toggle="tooltip" title="Индексы показывают, как меняется стоимость набора продуктов для приготовления блюда."></button>
             </h2>
-            <button class="bel-link" data-bs-toggle="modal" data-bs-target="#all-indexes">Все индексы <i class="bi bi-arrow-right"></i></button>
+            <a class="bel-link" href="bel-indexes-all.html">Все индексы <i class="bi bi-arrow-right"></i></a>
           </div>
           <div class="bel-grid" data-dishes></div>
-          <div class="modal fade" id="all-indexes" tabindex="-1" aria-labelledby="all-indexes-title" aria-hidden="true">
-            <div class="modal-dialog modal-dialog-centered">
-              <div class="modal-content p-4">
-                <div class="d-flex justify-content-between mb-3">
-                  <h3 id="all-indexes-title">Все индексы</h3>
-                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
-                </div>
-                <div data-dish-list></div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section id="dish" hidden>
-          <h2>Почему изменился Индекс «Драника»?</h2>
-          <div class="bel-panel border-20 bel-detail">
-            <img class="border-10" src="./img/bel-indexes/draniki2.png" alt="" loading="lazy">
-            <div class="bel-stats">
-  <div class="bel-box">
-    <span>Индекс «Драника»</span>
-    <strong data-value>2,14 ƃ</strong>
-    <p>Данные за период: 1–7 мая 2026 года</p>
-  </div>
-  <div class="bel-box">
-    <span>Изменение за неделю</span>
-    <strong data-change class="color-red"><i class="bi bi-arrow-up-short"></i>+5,7%</strong>
-    <p><b class="color-red fs-16">+0,13 ƃ</b> к предыдущей неделе</p>
-  </div>
-</div>
-
-            <div class="bel-box">
-              <h3 class="mb-3">Изменение стоимости отдельных ингредиентов</h3>
-              <table class="bel-table w-100">
-  <caption class="visually-hidden">Ингредиенты блюда</caption>
-  <thead>
-    <tr>
-      <th scope="col">№</th>
-      <th scope="col">Товар</th>
-      <th scope="col">Средняя стоимость, ƃ</th>
-      <th scope="col">Динамика</th>
-    </tr>
-  </thead>
-  <tbody data-products="dish"></tbody>
-</table>
-
-            </div>
-          </div>
         </section>
 
         <section>
-          <div class="bel-heading">
-            <h2>Методика расчета</h2>
-            <button class="bel-link collapsed" data-bs-toggle="collapse" data-bs-target="#method" aria-expanded="false" aria-controls="method">
-              Подробнее <i class="bi bi-arrow-right"></i>
-            </button>
-          </div>
-          <ol class="bel-grid list-unstyled">
-            <li class="bel-card">
-              <img class="bel-icon" src="./img/bel-indexes/receipt-text.png" alt="">
-              <h3>Сбор данных</h3>
-              Получение данных о покупках через систему контроля кассового оборудования
-            </li>
-            <li class="bel-card">
-              <img class="bel-icon" src="./img/bel-indexes/list-filter-plus.png" alt="">
-              <h3>Обработка</h3>
-              Систематизация информации о товарах и их стоимости
-            </li>
-            <li class="bel-card">
-              <img class="bel-icon" src="./img/bel-indexes/calculator.png" alt="">
-              <h3>Расчет показателей</h3>
-              Данные агрегируются, рассчитываются индексы и стоимость базовой корзины
-            </li>
-            <li class="bel-card">
-              <img class="bel-icon" src="./img/bel-indexes/chart-column-big.png" alt="">
-              <h3>Анализ и сравнение</h3>
-              Сравнение показателей по регионам и периодам
-            </li>
-          </ol>
-          <div class="collapse" id="method">
-            <p class="mt-4">Для сравнения используют один и тот же набор продуктов и одинаковые количества каждого товара.
-              Изменение стоимости показано в белорусских рублях и процентах к предыдущему периоду.
-              На карте более тёмным цветом отмечены регионы с более высокой стоимостью базовой корзины.</p>
-          </div>
-        </section>
+  <div class="bel-heading">
+    <h2>Методика расчета</h2>
+    <button class="bel-link collapsed" data-bs-toggle="collapse" data-bs-target="#method" aria-expanded="false" aria-controls="method">
+      Подробнее <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+  <ol class="bel-grid list-unstyled">
+    <li class="bel-card">
+      <img class="bel-icon" src="./img/bel-indexes/receipt-text.png" alt="">
+      <h3>Сбор данных</h3>
+      Получение данных о покупках через систему контроля кассового оборудования
+    </li>
+    <li class="bel-card">
+      <img class="bel-icon" src="./img/bel-indexes/list-filter-plus.png" alt="">
+      <h3>Обработка</h3>
+      Систематизация информации о товарах и их стоимости
+    </li>
+    <li class="bel-card">
+      <img class="bel-icon" src="./img/bel-indexes/calculator.png" alt="">
+      <h3>Расчет показателей</h3>
+      Данные агрегируются, рассчитываются индексы и стоимость базовой корзины
+    </li>
+    <li class="bel-card">
+      <img class="bel-icon" src="./img/bel-indexes/chart-column-big.png" alt="">
+      <h3>Анализ и сравнение</h3>
+      Сравнение показателей по регионам и периодам
+    </li>
+  </ol>
+  <div class="collapse" id="method">
+    <p class="mt-4">Для сравнения используют один и тот же набор продуктов и одинаковые количества каждого товара.
+      Изменение стоимости показано в белорусских рублях и процентах к предыдущему периоду.
+      На карте более тёмным цветом отмечены регионы с более высокой стоимостью базовой корзины.</p>
+  </div>
+</section>
+
       </main>
     </div>
     <footer class="footer">
